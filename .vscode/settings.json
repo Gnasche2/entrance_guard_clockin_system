@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "*.tpl": "html",
+        "cl_link.h": "c",
+        "execute_mode.h": "c",
+        "string.h": "c",
+        "modes.h": "c",
+        "ser_link.h": "c",
+        "utils.h": "c",
+        "epoll.h": "c",
+        "sqlite3.h": "c",
+        "sql.h": "c",
+        "global.h": "c",
+        "pthread.h": "c"
+    }
+}
